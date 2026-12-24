@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Orlando Aguilar - Automating Linux systems, observability, and self-hosted infrastructure.">
+  <defs>
+    <style>
+      .prompt-user {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 17px;
+        fill: #58A6FF;
+        fill-opacity: 0.9;
+      }
+      .prompt-sym {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 17px;
+        fill: #8B949E;
+      }
+      .ascii {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-size: 22px;
+        font-weight: 400;
+        fill: #F0F6FC;
+      }
+      .tagline {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 22px;
+        font-weight: 400;
+        fill: #8B949E;
+      }
+      .cursor {
+        fill: #58A6FF;
+        animation: blink 2.4s step-end infinite;
+      }
+      @keyframes blink {
+        0%, 55% { opacity: 0.9; }
+        56%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { animation: none; opacity: 0.8; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Minimal terminal prompt with thin blinking cursor -->
+  <text x="84" y="68" textLength="148" lengthAdjust="spacing"><tspan class="prompt-user">ouar@ouarit</tspan><tspan class="prompt-sym">:~$</tspan></text>
+  <rect x="240" y="53" width="2.2" height="19" rx="1" class="cursor"/>
+
+  <!-- Block ASCII art name -->
+  <text x="84" y="128" class="ascii" xml:space="preserve">▄▀▀▄ █▀▀▄ █    ▄▀▀▄ █▄ █ █▀▀▄ ▄▀▀▄    ▄▀▀▄ ▄▀▀▀ █  █ ▀█▀ █    ▄▀▀▄ █▀▀▄</text>
+  <text x="84" y="152" class="ascii" xml:space="preserve">█  █ █▄▄▀ █    █▄▄█ █ ▀█ █  █ █  █    █▄▄█ █ ▀█ █  █  █  █    █▄▄█ █▄▄▀</text>
+  <text x="84" y="176" class="ascii" xml:space="preserve">▀▄▄▀ █ ▀▄ █▄▄▄ █  █ █  █ █▄▄▀ ▀▄▄▀    █  █ ▀▄▄▀ ▀▄▄▀ ▄█▄ █▄▄▄ █  █ █ ▀▄</text>
+
+  <!-- Single-line tagline (7 words) -->
+  <text x="84" y="232" class="tagline">Automating Linux systems, observability, and self-hosted infrastructure.</text>
+</svg>
