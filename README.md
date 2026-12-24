@@ -33,6 +33,7 @@
 | :--- | :--- | :--- |
 | [`acta`](https://github.com/ouarIT/acta) | Go · PipeWire · Local LLM | Single-binary Linux daemon & CLI that captures call audio and generates offline transcripts and Markdown minutes. |
 | [`zabbix-templates`](https://github.com/ouarIT/zabbix-templates) | Zabbix 7.0 · Redfish · JS | Templates for Huawei iBMC hardware telemetry and dynamic Top-N CPU/RAM process discovery. |
+| [`odoo-ansible-platform`](https://github.com/ouarIT/odoo-ansible-platform) | Ansible · Docker · PgBouncer | Multi-tenant Odoo Linux hardening, base infrastructure, tenant provisioning, and offboarding playbooks. |
 | [`homelab-k8s`](https://github.com/ouarIT/homelab-k8s) | k3s · Sealed Secrets | Declarative Kubernetes homelab manifests and disaster recovery runbook. |
 | [`vllm-project`](https://github.com/ouarIT/vllm-project) | Podman Quadlets · ROCm | Local LLM inference setup running vLLM on AMD Radeon RX 9070 XT. |
 | [`plasma-attackshark-battery`](https://github.com/ouarIT/plasma-attackshark-battery) | QML · Python · udev | Lightweight KDE Plasma 6 widget for wireless mouse battery monitoring over `hidraw`. |
