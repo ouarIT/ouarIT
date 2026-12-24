@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Orlando Aguilar — Automating Linux systems, observability, and self-hosted infrastructure." width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Orlando Aguilar — Automating Linux systems, observability, and self-hosted infrastructure." width="100%" />
 </p>
 
 <p align="center">
