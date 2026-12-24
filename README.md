@@ -14,16 +14,16 @@
 
 ### What I Work On
 
-- **Monitoring & Observability:** Zabbix (7.0/8.0 HA, proxies, Redfish, JMX), PostgreSQL/TimescaleDB, Prometheus, Grafana, and OpenTelemetry.
-- **Linux Infrastructure & Security:** RHEL, Rocky Linux, Ubuntu, Debian, `systemd`, `SELinux`, `firewalld`, Nginx/HAProxy, Wazuh SIEM, and internal TLS/PKI.
-- **Automation & Containers:** Ansible, Semaphore UI, Forgejo Actions, self-hosted CI/CD, and rootless Podman Quadlets (including air-gapped environments).
-- **Homelab & Local AI:** `k3s` with Sealed Secrets, local LLM inference (`Ollama` / `vLLM`), and CLI/daemon tools in Go and Python.
+- **Observability & Monitoring:** High-availability monitoring (`Zabbix`), time-series database tuning (`TimescaleDB`), and telemetry pipelines.
+- **Linux Infrastructure & Security:** Multi-distro server administration, host hardening (`SELinux`, `Wazuh`, internal `TLS/PKI`), and reproducible baselines.
+- **Automation & Containers:** Git-driven IaC, internal CI/CD, and rootless `Podman Quadlets` built for isolated environments.
+- **Homelab & Tooling:** `k3s` with `Sealed Secrets`, local LLM inference (`Ollama` / `vLLM`), and Linux daemons/CLIs in Go and Python.
 
 ### Core Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,redhat,ubuntu,debian,ansible,docker,kubernetes,nginx,prometheus,grafana,postgres,py,go,bash,git,githubactions,aws&perline=9" alt="Core Stack" />
+    <img src="https://skillicons.dev/icons?i=linux,redhat,ansible,docker,kubernetes,nginx,prometheus,grafana,postgres,py,go,git&perline=12" alt="Core Stack" />
   </a>
 </p>
 
@@ -40,14 +40,14 @@
 
 ### Certifications
 
-`Zabbix Certified Professional 7.0` · `Zabbix Certified Specialist 7.0` · `PCAP – Certified Associate in Python Programming`
+Zabbix Certified Professional 7.0 · Zabbix Certified Specialist 7.0 · PCAP – Certified Associate in Python
 
 ---
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ouarIT/ouarIT/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ouarIT/ouarIT/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ouarIT/ouarIT/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ouarIT/ouarIT/output/github-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ouarIT/ouarIT/output/github-snake.svg?v=2" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ouarIT/ouarIT/output/github-snake.svg?v=2" />
   </picture>
 </p>
